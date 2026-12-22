@@ -149,6 +149,7 @@ funding_scholarships:
 
 # ocgs_category: refereed_proceedings | journal | chapter | other — drives the OCGS publication tables
 publications:
+  - { date: 2026-12-22, refereed: true, ocgs_category: journal, text: "Bergmann, M. F. (2026). \"Calibrated Temperature: AI Hallucination as Improvisational Practice.\" Critical Studies in Improvisation / Études critiques en improvisation, Vol. 17, No. 2, December 22, 2026. DOI: 10.21083/csieci.v17i2.9289." }
   - { date: 2022-07, sshrc: true, refereed: true, ocgs_category: refereed_proceedings, text: "Bouchard, D., Cristiá, C., Robert, D., and Bergmann, M. (2022). \"Augmented Symphony: An augmented reality application for immersive music listening.\" Proceedings of EVA London 2022, Electronic Workshops in Computing, BCS Learning & Development, London, UK, July 4–8, 2022, pp. 208–209. DOI: 10.14236/ewic/EVA2022.39." }
   - { date: 2022-05, sshrc: true, ocgs_category: other, text: "Cristiá, C., Bouchard, D., Bergmann, M., et al. (2022). Orchestra Remote Delivery during COVID-19 Database. Open data set, Open Science Framework, May 5, 2022. DOI: 10.17605/OSF.IO/WCDU2." }
   - { date: 2021, ocgs_category: other, text: "Bergmann, M. F., and McGuire, B. (2021). \"Uncanny Text.\" Belfield Literary Review: New TransAtlantic Dialogues, ed. Gregory Betts and Lucy Collins, Spring 2021, pp. 96–99." }

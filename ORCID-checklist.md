@@ -6,6 +6,7 @@ Compared against cv.yaml, 2026-10-29, from the public ORCID record. ORCID now ho
 
 - [ ] **Orchestra Remote Delivery during COVID-19 Database**: ORCID still says **2021**; the data set was published **May 5, 2022** (DOI 10.17605/OSF.IO/WCDU2). Change the year to 2022.
 - [ ] **Uncanny Text**: the type is now journal article (done), but the journal title reads only "New TransAtlantic Dialogues". Use *Belfield Literary Review: New TransAtlantic Dialogues*, Spring 2021, pp. 96–99.
+- [ ] **Calibrated Temperature** (CSI/ÉCI 17.2, 2026-12-22): on ORCID, added by the journal, but without its DOI. Add 10.21083/csieci.v17i2.9289 once it resolves.
 - [ ] **Academic Integrity Committee**: ORCID starts it in **2012**; cv.yaml has **2019–2022**.
 - [ ] **TFA Representative's Council**: ORCID has only the 2018–2022 term. Add the current term, 2026-09 to present.
 - [ ] **CITT membership**: ORCID has no start date and an end date of 2018; cv.yaml has 2018 to present. The start year looks like it went into the end-date field.

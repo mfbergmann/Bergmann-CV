@@ -1,8 +1,8 @@
 # Michael F Bergmann
 
-*Six-year window: contributions since 2020-10-29. \* = resulted from previous SSHRC support.*
+*Six-year window: contributions since 2020-12-22. \* = resulted from previous SSHRC support.*
 
-<!-- Generated 2026-10-29; prose sections (significance, training narrative, relevant experience) live in prose/sshrc-prose.md and are appended below. -->
+<!-- Generated 2026-12-22; prose sections (significance, training narrative, relevant experience) live in prose/sshrc-prose.md and are appended below. -->
 
 
 # 1. Research Contributions Over the Last Six Years
@@ -12,6 +12,7 @@
 
 |  |  |
 |:------------------------|:----------------------------------------------------------------------------|
+| **2026-12** | Bergmann, M. F. (2026). "Calibrated Temperature: AI Hallucination as Improvisational Practice." Critical Studies in Improvisation / Études critiques en improvisation, Vol. 17, No. 2, December 22, 2026. DOI: 10.21083/csieci.v17i2.9289. |
 | **2022-07** | \* Bouchard, D., Cristiá, C., Robert, D., and Bergmann, M. (2022). "Augmented Symphony: An augmented reality application for immersive music listening." Proceedings of EVA London 2022, Electronic Workshops in Computing, BCS Learning & Development, London, UK, July 4–8, 2022, pp. 208–209. DOI: 10.14236/ewic/EVA2022.39. |
 
 

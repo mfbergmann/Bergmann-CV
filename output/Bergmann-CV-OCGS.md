@@ -3,7 +3,7 @@
 Associate Professor, Performance, The Creative School, Toronto Metropolitan University  
 ORCID: 0000-0002-5698-8121 · mfb@torontomu.ca · https://bergmann.ai
 
-<!-- Generated 2026-10-29 from cv.yaml — do not edit outputs directly. -->
+<!-- Generated 2026-12-22 from cv.yaml — do not edit outputs directly. -->
 
 
 ## a) Name
@@ -139,11 +139,18 @@ None — the School of Performance offers no graduate program; graduate work is 
 - Books authored: 0
 - Books edited: 0
 - Chapters in books: 0
-- Papers in refereed journals: 0
+- Papers in refereed journals: 1
 - Papers in refereed conference proceedings: 1
 - Major invited contributions and/or technical reports: 0
 - Abstracts and/or papers read: 21
 - Other (data sets, magazine and literary publications): 3
+
+
+## Papers in refereed journals
+
+|  |  |
+|:------------------------|:----------------------------------------------------------------------------|
+| **2026-12** | Bergmann, M. F. (2026). "Calibrated Temperature: AI Hallucination as Improvisational Practice." Critical Studies in Improvisation / Études critiques en improvisation, Vol. 17, No. 2, December 22, 2026. DOI: 10.21083/csieci.v17i2.9289. |
 
 
 ## Papers in refereed conference proceedings

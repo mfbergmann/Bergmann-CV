@@ -3,7 +3,7 @@
 Associate Professor, Performance, The Creative School, Toronto Metropolitan University  
 ORCID: 0000-0002-5698-8121 · mfb@torontomu.ca · https://bergmann.ai
 
-<!-- Generated 2026-10-29 from cv.yaml — do not edit outputs directly. -->
+<!-- Generated 2026-12-22 from cv.yaml — do not edit outputs directly. -->
 
 
 *The complete record. Archive sections at the end hold historical credits excluded from the rendered CVs; filter from here when building any application-specific version.*
@@ -71,6 +71,7 @@ ORCID: 0000-0002-5698-8121 · mfb@torontomu.ca · https://bergmann.ai
 
 |  |  |
 |:------------------------|:----------------------------------------------------------------------------|
+| **2026-12** | Bergmann, M. F. (2026). "Calibrated Temperature: AI Hallucination as Improvisational Practice." Critical Studies in Improvisation / Études critiques en improvisation, Vol. 17, No. 2, December 22, 2026. DOI: 10.21083/csieci.v17i2.9289. |
 | **2022-07** | Bouchard, D., Cristiá, C., Robert, D., and Bergmann, M. (2022). "Augmented Symphony: An augmented reality application for immersive music listening." Proceedings of EVA London 2022, Electronic Workshops in Computing, BCS Learning & Development, London, UK, July 4–8, 2022, pp. 208–209. DOI: 10.14236/ewic/EVA2022.39. |
 | **2022-05** | Cristiá, C., Bouchard, D., Bergmann, M., et al. (2022). Orchestra Remote Delivery during COVID-19 Database. Open data set, Open Science Framework, May 5, 2022. DOI: 10.17605/OSF.IO/WCDU2. |
 | **2021** | Bergmann, M. F., and McGuire, B. (2021). "Uncanny Text." Belfield Literary Review: New TransAtlantic Dialogues, ed. Gregory Betts and Lucy Collins, Spring 2021, pp. 96–99. |

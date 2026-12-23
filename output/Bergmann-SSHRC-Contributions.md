@@ -1,8 +1,8 @@
 # Michael F Bergmann
 
-*Six-year window: contributions since 2020-12-22. \* = resulted from previous SSHRC support.*
+*Six-year window: contributions since 2020-12-23. \* = resulted from previous SSHRC support.*
 
-<!-- Generated 2026-12-22; prose sections (significance, training narrative, relevant experience) live in prose/sshrc-prose.md and are appended below. -->
+<!-- Generated 2026-12-23; prose sections (significance, training narrative, relevant experience) live in prose/sshrc-prose.md and are appended below. -->
 
 
 # 1. Research Contributions Over the Last Six Years
